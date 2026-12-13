@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_utc": "2026-12-12T06:55:46.243507+00:00",
-    "generated_display": "Dec 11 2026, 10:55 PM PT",
+    "generated_utc": "2026-12-13T05:29:39.917597+00:00",
+    "generated_display": "Dec 12 2026, 9:29 PM PT",
     "schema_version": 3,
     "notes": "Each metric carries status/source. status 'proxy' = computed stand-in for a proprietary/unavailable series (see notes)."
   },
@@ -566,12 +566,12 @@
       "below_40": false
     },
     "mcclellan": {
-      "value": -39.24,
+      "value": -35.23,
       "status": "proxy",
       "source": "Alpaca S&P500 internals",
       "notes": "Ratio-adjusted McClellan Oscillator (S&P500 proxy). Seeds/accumulates via state file across daily runs; trust after ~40 sessions.",
-      "ema19": -71.017,
-      "ema39": -31.774,
+      "ema19": -66.921,
+      "ema39": -31.688,
       "negative": true
     },
     "hindenburg_omen_today": {
@@ -616,12 +616,13 @@
       "source": "Alpaca S&P500 internals (cluster)",
       "notes": "CONFIRMED when 2+ raw flags occur within 30 days. Retained as breadth data only \u2014 NOT an active alert (high false positive rate).",
       "derived": true,
-      "count": 3,
+      "count": 4,
       "window_days": 30,
       "dates": [
         "2026-11-17",
         "2026-11-18",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     }
   },
@@ -833,7 +834,7 @@
       "above_50": false
     },
     "composite": {
-      "value": 54.3,
+      "value": 54.2,
       "status": "ok",
       "source": "derived",
       "notes": "5-bucket weighted composite: credit(30%) cycle(25%) valuation(20%,capped70) breadth(15%) labor(10%)",
@@ -868,7 +869,7 @@
       "derived": true
     },
     "breadth_score": {
-      "value": 56.0,
+      "value": 55.4,
       "status": "ok",
       "source": "derived",
       "notes": "Breadth bucket: % above 200DMA(60%) McClellan percentile(40%)",
@@ -948,37 +949,6 @@
     "summary": "2 of 4 regime conditions active \u2014 Watch. Valuations are stretched \u2014 the Buffett indicator at a record, a thin equity-risk premium. Still, the cycle holds \u2014 leading indicators still rising, the yield curve still positive, credit spreads calm. Breadth is healthy, so no regime break yet."
   },
   "history": [
-    {
-      "date": "2026-09-11",
-      "composite": 50.6,
-      "structural": 92.4,
-      "cycle": 38.3,
-      "cape": 40.73,
-      "buffett_z": 3.61,
-      "yield_curve": 0.95,
-      "hy_oas": 2.7,
-      "vix": 15.7,
-      "pct_above_200": 55.1,
-      "goldman": 54.4,
-      "hindenburg_raw": false,
-      "titanic_raw": false,
-      "new_high_pct": 2.0,
-      "new_low_pct": 1.6,
-      "fear_greed": 34.2,
-      "umich": 55.2,
-      "sloos": 0.0,
-      "margin_debt_yoy": 46.58,
-      "hy_momentum_bps": -1.0,
-      "hy_mom_score": 49.7,
-      "regime_count": 1,
-      "credit_score": 58.3,
-      "cycle_score": 38.3,
-      "valuation_score": 92.4,
-      "breadth_score": 55.3,
-      "labor_score": 12.2,
-      "lei_streak": 0,
-      "nyfed_prob": 12.2
-    },
     {
       "date": "2026-09-12",
       "composite": 50.0,
@@ -3734,6 +3704,37 @@
       "cycle_score": 36.3,
       "valuation_score": 80.9,
       "breadth_score": 56.0,
+      "labor_score": 12.2,
+      "lei_streak": 0,
+      "nyfed_prob": 19.2
+    },
+    {
+      "date": "2026-12-13",
+      "composite": 54.2,
+      "structural": 80.9,
+      "cycle": 36.3,
+      "cape": 30.81,
+      "buffett_z": 3.43,
+      "yield_curve": 0.51,
+      "hy_oas": 3.76,
+      "vix": 23.25,
+      "pct_above_200": 48.8,
+      "goldman": 48.9,
+      "hindenburg_raw": false,
+      "titanic_raw": true,
+      "new_high_pct": 0.2,
+      "new_low_pct": 3.2,
+      "fear_greed": 24.5,
+      "umich": 48.0,
+      "sloos": 1.7,
+      "margin_debt_yoy": 29.76,
+      "hy_momentum_bps": 111.0,
+      "hy_mom_score": 87.0,
+      "regime_count": 2,
+      "credit_score": 72.1,
+      "cycle_score": 36.3,
+      "valuation_score": 80.9,
+      "breadth_score": 55.4,
       "labor_score": 12.2,
       "lei_streak": 0,
       "nyfed_prob": 19.2
