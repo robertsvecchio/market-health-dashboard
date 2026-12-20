@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_utc": "2026-12-19T18:07:05.198716+00:00",
-    "generated_display": "Dec 19 2026, 10:07 AM PT",
+    "generated_utc": "2026-12-20T18:09:30.524183+00:00",
+    "generated_display": "Dec 20 2026, 10:09 AM PT",
     "schema_version": 3,
     "notes": "Each metric carries status/source. status 'proxy' = computed stand-in for a proprietary/unavailable series (see notes)."
   },
@@ -566,12 +566,12 @@
       "below_40": false
     },
     "mcclellan": {
-      "value": 48.19,
+      "value": 73.19,
       "status": "proxy",
       "source": "Alpaca S&P500 internals",
       "notes": "Ratio-adjusted McClellan Oscillator (S&P500 proxy). Seeds/accumulates via state file across daily runs; trust after ~40 sessions.",
-      "ema19": 75.159,
-      "ema39": 26.967,
+      "ema19": 129.967,
+      "ema39": 56.781,
       "negative": false
     },
     "hindenburg_omen_today": {
@@ -835,7 +835,7 @@
       "above_50": false
     },
     "composite": {
-      "value": 52.3,
+      "value": 51.8,
       "status": "ok",
       "source": "derived",
       "notes": "5-bucket weighted composite: credit(30%) cycle(25%) valuation(20%,capped70) breadth(15%) labor(10%)",
@@ -870,7 +870,7 @@
       "derived": true
     },
     "breadth_score": {
-      "value": 43.7,
+      "value": 40.4,
       "status": "ok",
       "source": "derived",
       "notes": "Breadth bucket: % above 200DMA(60%) McClellan percentile(40%)",
@@ -950,37 +950,6 @@
     "summary": "2 of 4 regime conditions active \u2014 Watch. Valuations are stretched \u2014 the Buffett indicator at a record, a thin equity-risk premium. Still, the cycle holds \u2014 leading indicators still rising, the yield curve still positive, credit spreads calm. Breadth is healthy, so no regime break yet."
   },
   "history": [
-    {
-      "date": "2026-09-18",
-      "composite": 50.0,
-      "structural": 93.6,
-      "cycle": 37.9,
-      "cape": 40.99,
-      "buffett_z": 3.61,
-      "yield_curve": 0.82,
-      "hy_oas": 2.7,
-      "vix": 15.4,
-      "pct_above_200": 48.5,
-      "goldman": 53.2,
-      "hindenburg_raw": false,
-      "titanic_raw": true,
-      "new_high_pct": 0.2,
-      "new_low_pct": 5.19,
-      "fear_greed": 28.4,
-      "umich": 55.2,
-      "sloos": 0.0,
-      "margin_debt_yoy": 46.58,
-      "hy_momentum_bps": 4.0,
-      "hy_mom_score": 51.3,
-      "regime_count": 1,
-      "credit_score": 58.2,
-      "cycle_score": 37.9,
-      "valuation_score": 93.6,
-      "breadth_score": 52.5,
-      "labor_score": 12.2,
-      "lei_streak": 0,
-      "nyfed_prob": 14.1
-    },
     {
       "date": "2026-09-19",
       "composite": 50.3,
@@ -3736,6 +3705,37 @@
       "cycle_score": 36.7,
       "valuation_score": 81.2,
       "breadth_score": 43.7,
+      "labor_score": 12.2,
+      "lei_streak": 0,
+      "nyfed_prob": 18.3
+    },
+    {
+      "date": "2026-12-20",
+      "composite": 51.8,
+      "structural": 81.2,
+      "cycle": 36.7,
+      "cape": 30.81,
+      "buffett_z": 3.43,
+      "yield_curve": 0.56,
+      "hy_oas": 3.71,
+      "vix": 17.39,
+      "pct_above_200": 49.8,
+      "goldman": 49.3,
+      "hindenburg_raw": false,
+      "titanic_raw": false,
+      "new_high_pct": 1.6,
+      "new_low_pct": 1.0,
+      "fear_greed": 40.4,
+      "umich": 51.5,
+      "sloos": 1.7,
+      "margin_debt_yoy": 29.76,
+      "hy_momentum_bps": 103.0,
+      "hy_mom_score": 84.3,
+      "regime_count": 2,
+      "credit_score": 71.1,
+      "cycle_score": 36.7,
+      "valuation_score": 81.2,
+      "breadth_score": 40.4,
       "labor_score": 12.2,
       "lei_streak": 0,
       "nyfed_prob": 18.3
