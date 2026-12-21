@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_utc": "2026-12-20T18:09:30.524183+00:00",
-    "generated_display": "Dec 20 2026, 10:09 AM PT",
+    "generated_utc": "2026-12-21T21:56:58.321958+00:00",
+    "generated_display": "Dec 21 2026, 1:56 PM PT",
     "schema_version": 3,
     "notes": "Each metric carries status/source. status 'proxy' = computed stand-in for a proprietary/unavailable series (see notes)."
   },
@@ -286,7 +286,7 @@
       "value": 4.14,
       "status": "ok",
       "source": "FRED:DFF",
-      "asof": "2026-12-17",
+      "asof": "2026-12-18",
       "notes": "Effective federal funds rate",
       "trend": {
         "direction": "rising",
@@ -348,15 +348,15 @@
       }
     },
     "hy_oas": {
-      "value": 3.71,
+      "value": 3.65,
       "status": "ok",
       "source": "FRED:BAMLH0A0HYM2",
-      "asof": "2026-12-17",
+      "asof": "2026-12-18",
       "notes": "ICE BofA US High-Yield option-adjusted credit spread",
       "trend": {
         "direction": "rising",
-        "change": 0.24,
-        "pct": 6.92,
+        "change": 0.13,
+        "pct": 3.69,
         "periods": 21
       },
       "threshold_label": "Low",
@@ -364,15 +364,15 @@
       "complacency_note": ""
     },
     "ig_oas": {
-      "value": 0.99,
+      "value": 0.97,
       "status": "ok",
       "source": "FRED:BAMLC0A0CM",
-      "asof": "2026-12-17",
+      "asof": "2026-12-18",
       "notes": "ICE BofA US Investment-Grade option-adjusted credit spread",
       "trend": {
         "direction": "rising",
-        "change": 0.06,
-        "pct": 6.45,
+        "change": 0.03,
+        "pct": 3.19,
         "periods": 21
       }
     },
@@ -390,15 +390,15 @@
       }
     },
     "real_10y": {
-      "value": 2.86,
+      "value": 2.84,
       "status": "ok",
       "source": "FRED:DFII10",
-      "asof": "2026-12-17",
+      "asof": "2026-12-18",
       "notes": "10yr TIPS yield (real) \u2014 for Excess CAPE Yield",
       "trend": {
         "direction": "falling",
-        "change": -0.03,
-        "pct": -1.04,
+        "change": -0.04,
+        "pct": -1.39,
         "periods": 21
       }
     },
@@ -462,11 +462,11 @@
       "derived": true
     },
     "hy_momentum": {
-      "value": 84.3,
+      "value": 83.0,
       "status": "ok",
       "source": "derived:FRED:BAMLH0A0HYM2",
       "notes": "HY OAS 90-day rate-of-change converted to 0-100 risk score. >75 = spreads widening fast = credit stress signal.",
-      "change_90d_bps": 103.0,
+      "change_90d_bps": 99.0,
       "derived": true,
       "threshold_label": "Elevated"
     },
@@ -496,7 +496,7 @@
       "elevated": true
     },
     "excess_cape_yield": {
-      "value": 0.39,
+      "value": 0.41,
       "status": "ok",
       "source": "Shiller + FRED:DFII10 (computed)",
       "notes": "Excess CAPE Yield = CAPE earnings yield minus real 10yr.",
@@ -510,44 +510,44 @@
       "vs_mean": 6.0
     },
     "ad_line_proxy": {
-      "value": 0.2956,
+      "value": 0.2936,
       "status": "ok",
       "source": "yfinance:RSP/SPY",
-      "asof": "2026-12-18",
+      "asof": "2026-12-21",
       "notes": "RSP/SPY ratio as breadth divergence proxy. Falling = megacap masking.",
-      "ratio_21d_pct": 0.2,
+      "ratio_21d_pct": -0.67,
       "bearish_divergence": false
     }
   },
   "trend": {
     "spx_price": {
-      "value": 7301.33,
+      "value": 7349.16,
       "status": "ok",
       "source": "yfinance:^GSPC",
-      "asof": "2026-12-18"
+      "asof": "2026-12-21"
     },
     "spx_vs_200dma": {
-      "value": -1.06,
+      "value": -0.45,
       "status": "ok",
       "source": "yfinance:^GSPC",
-      "asof": "2026-12-18",
+      "asof": "2026-12-21",
       "notes": "% above/below 200-DMA. Negative = below."
     },
     "dma200_slope": {
       "value": "rising",
       "status": "ok",
       "source": "yfinance:^GSPC",
-      "asof": "2026-12-18",
+      "asof": "2026-12-21",
       "notes": "200-DMA direction over last 21 sessions"
     },
     "weekly_macd": {
-      "value": -37.1256,
+      "value": -35.8765,
       "status": "ok",
       "source": "yfinance:^GSPC",
-      "asof": "2026-12-18",
+      "asof": "2026-12-21",
       "notes": "Weekly MACD line vs signal",
-      "signal": 36.1408,
-      "histogram": -73.2664,
+      "signal": 21.7373,
+      "histogram": -57.6139,
       "bearish": true
     }
   },
@@ -558,7 +558,7 @@
       "source": "github_csv"
     },
     "pct_above_200dma": {
-      "value": 49.8,
+      "value": 51.0,
       "status": "ok",
       "source": "Alpaca S&P500 internals",
       "notes": "percent of S&P 500 members above their 200-DMA",
@@ -566,12 +566,12 @@
       "below_40": false
     },
     "mcclellan": {
-      "value": 73.19,
+      "value": 72.83,
       "status": "proxy",
       "source": "Alpaca S&P500 internals",
       "notes": "Ratio-adjusted McClellan Oscillator (S&P500 proxy). Seeds/accumulates via state file across daily runs; trust after ~40 sessions.",
-      "ema19": 129.967,
-      "ema39": 56.781,
+      "ema19": 136.571,
+      "ema39": 63.742,
       "negative": false
     },
     "hindenburg_omen_today": {
@@ -579,7 +579,7 @@
       "status": "proxy",
       "source": "Alpaca S&P500 internals",
       "notes": "PROXY on S&P500 (true indicator is NYSE-wide). RAW same-day flag \u2014 retained as breadth data only. High false positive rate; removed from alerts.",
-      "new_high_pct": 1.6,
+      "new_high_pct": 1.8,
       "new_low_pct": 1.0,
       "cond_counts": false,
       "cond_ratio": true,
@@ -591,11 +591,11 @@
       "status": "proxy",
       "source": "Alpaca S&P500 internals",
       "notes": "PROXY on S&P500. RAW same-day flag. Retained as breadth data only. High false positive rate; removed from alerts.",
-      "new_highs": 8,
+      "new_highs": 9,
       "new_lows": 5
     },
     "zweig_adv_ratio": {
-      "value": 0.812,
+      "value": 0.598,
       "status": "proxy",
       "source": "Alpaca S&P500 internals",
       "notes": "Advancers/(Adv+Dec). Zweig Breadth Thrust = 10-day avg moving <0.40 to >0.615 within 10 days; needs multi-day history (alert script)."
@@ -629,12 +629,12 @@
   },
   "sentiment": {
     "vix": {
-      "value": 17.39,
+      "value": 17.0,
       "status": "ok",
       "source": "yfinance:^VIX",
-      "asof": "2026-12-18",
+      "asof": "2026-12-21",
       "notes": "CBOE Volatility Index",
-      "ma20": 22.92,
+      "ma20": 22.44,
       "above_40": false,
       "above_30": false
     },
@@ -648,14 +648,13 @@
       "fear": false
     },
     "fear_greed": {
-      "value": 40.4,
+      "value": 40.1,
       "status": "ok",
       "source": "CNN (production.dataviz.cnn.io)",
       "notes": "CNN's official Fear & Greed Index. 0=Extreme Fear, 100=Extreme Greed.",
       "label": "Fear",
-      "timestamp": "2026-12-18T23:59:51+00:00",
+      "timestamp": "2026-12-21T21:37:12+00:00",
       "spark": [
-        32.9,
         34.4,
         30.8,
         26.3,
@@ -693,111 +692,112 @@
         24.0,
         28.2,
         37.4,
-        40.4,
-        40.4
+        44.5,
+        40.1,
+        40.1
       ]
     }
   },
   "sectors": {
     "relative_strength": {
       "XLK": {
-        "value": -8.32,
+        "value": -8.96,
         "status": "ok",
         "source": "yfinance:XLK",
         "notes": "Technology: 3-month relative strength vs SPY (pct pts)",
         "name": "Technology",
-        "rsi": 55.0,
-        "sector_3m_pct": -14.27
+        "rsi": 55.3,
+        "sector_3m_pct": -13.69
       },
       "XLF": {
-        "value": 6.15,
+        "value": 5.48,
         "status": "ok",
         "source": "yfinance:XLF",
         "notes": "Financials: 3-month relative strength vs SPY (pct pts)",
         "name": "Financials",
-        "rsi": 45.9,
-        "sector_3m_pct": 0.2
+        "rsi": 46.2,
+        "sector_3m_pct": 0.75
       },
       "XLE": {
-        "value": 3.15,
+        "value": 1.81,
         "status": "ok",
         "source": "yfinance:XLE",
         "notes": "Energy: 3-month relative strength vs SPY (pct pts)",
         "name": "Energy",
-        "rsi": 44.5,
-        "sector_3m_pct": -2.8
+        "rsi": 46.8,
+        "sector_3m_pct": -2.92
       },
       "XLV": {
-        "value": 10.74,
+        "value": 10.22,
         "status": "ok",
         "source": "yfinance:XLV",
         "notes": "Health Care: 3-month relative strength vs SPY (pct pts)",
         "name": "Health Care",
         "rsi": 43.1,
-        "sector_3m_pct": 4.8
+        "sector_3m_pct": 5.49
       },
       "XLI": {
-        "value": 3.43,
+        "value": 2.76,
         "status": "ok",
         "source": "yfinance:XLI",
         "notes": "Industrials: 3-month relative strength vs SPY (pct pts)",
         "name": "Industrials",
-        "rsi": 51.1,
-        "sector_3m_pct": -2.52
+        "rsi": 52.4,
+        "sector_3m_pct": -1.97
       },
       "XLB": {
-        "value": 2.84,
+        "value": 1.89,
         "status": "ok",
         "source": "yfinance:XLB",
         "notes": "Materials: 3-month relative strength vs SPY (pct pts)",
         "name": "Materials",
-        "rsi": 41.3,
-        "sector_3m_pct": -3.11
+        "rsi": 40.7,
+        "sector_3m_pct": -2.84
       },
       "XLU": {
-        "value": 11.97,
+        "value": 12.51,
         "status": "ok",
         "source": "yfinance:XLU",
         "notes": "Utilities: 3-month relative strength vs SPY (pct pts)",
         "name": "Utilities",
-        "rsi": 48.9,
-        "sector_3m_pct": 6.02
+        "rsi": 47.6,
+        "sector_3m_pct": 7.77
       },
       "XLP": {
-        "value": 13.69,
+        "value": 10.59,
         "status": "ok",
         "source": "yfinance:XLP",
         "notes": "Consumer Staples: 3-month relative strength vs SPY (pct pts)",
         "name": "Consumer Staples",
-        "rsi": 45.8,
-        "sector_3m_pct": 7.75
+        "rsi": 38.2,
+        "sector_3m_pct": 5.86
       },
       "XLRE": {
-        "value": 10.18,
+        "value": 9.75,
         "status": "ok",
         "source": "yfinance:XLRE",
         "notes": "Real Estate: 3-month relative strength vs SPY (pct pts)",
         "name": "Real Estate",
-        "rsi": 57.7,
-        "sector_3m_pct": 4.24
+        "rsi": 52.6,
+        "sector_3m_pct": 5.02
       },
       "XLY": {
-        "value": 10.7,
+        "value": 10.96,
         "status": "ok",
         "source": "yfinance:XLY",
         "notes": "Consumer Discretionary: 3-month relative strength vs SPY (pct pts)",
         "name": "Consumer Discretionary",
-        "rsi": 52.4,
-        "sector_3m_pct": 4.75
+        "rsi": 52.1,
+        "sector_3m_pct": 6.23
       },
       "XLC": {
-        "value": 6.35,
+        "value": 7.1,
         "status": "ok",
         "source": "yfinance:XLC",
         "notes": "Communication Services: 3-month relative strength vs SPY (pct pts)",
         "name": "Communication Services",
-        "rsi": 62.8,
-        "sector_3m_pct": 0.41
+        "rsi": 64.9,
+        "sector_3m_pct": 2.37
       }
     },
     "cycle_phase": {
@@ -835,7 +835,7 @@
       "above_50": false
     },
     "composite": {
-      "value": 51.8,
+      "value": 51.5,
       "status": "ok",
       "source": "derived",
       "notes": "5-bucket weighted composite: credit(30%) cycle(25%) valuation(20%,capped70) breadth(15%) labor(10%)",
@@ -843,7 +843,7 @@
       "derived": true
     },
     "credit_score": {
-      "value": 71.1,
+      "value": 70.7,
       "status": "ok",
       "source": "derived",
       "notes": "Credit bucket: SLOOS(40%) HY momentum(35%) NFCI leverage(25%)",
@@ -862,7 +862,7 @@
       "yc_risk_score": 45
     },
     "valuation_score": {
-      "value": 81.2,
+      "value": 81.1,
       "status": "ok",
       "source": "derived",
       "notes": "Valuation bucket: CAPE(40%) Buffett(35%) ECY(25%). Capped at 70 in composite calculation.",
@@ -870,7 +870,7 @@
       "derived": true
     },
     "breadth_score": {
-      "value": 40.4,
+      "value": 39.7,
       "status": "ok",
       "source": "derived",
       "notes": "Breadth bucket: % above 200DMA(60%) McClellan percentile(40%)",
@@ -886,7 +886,7 @@
       "derived": true
     },
     "structural_score": {
-      "value": 81.2,
+      "value": 81.1,
       "status": "ok",
       "source": "derived",
       "notes": "alias for valuation_score (backward compat)",
@@ -924,7 +924,7 @@
     "readings": {
       "cape": "At the 66th percentile of all history; near its historical middle. Says little about this month, a lot about the next decade.",
       "buffett_indicator": "Total market value vs GDP is at a record extreme versus its own trend (z = +3.4). Watch the deviation, not the level.",
-      "excess_cape_yield": "0.39% \u2014 low \u2014 thin compensation for holding stocks over bonds.",
+      "excess_cape_yield": "0.41% \u2014 low \u2014 thin compensation for holding stocks over bonds.",
       "forward_pe": "22.0x next-12-month earnings \u2014 elevated, +6.0 vs the ~16x long-run mean.",
       "yield_curve_10y3m": "Comfortably positive \u2014 no recession signal here; falling lately.",
       "hy_oas": "Normal \u2014 no credit stress; spreads are widening (bond market getting nervous).",
@@ -937,50 +937,18 @@
       "nfci_leverage": "Negative \u2014 leverage/conditions looser than average (easy money).",
       "cc_delinquency": "Credit-card delinquencies at 2.83%.",
       "auto_delinquency": "Auto-loan delinquencies at 1.38%.",
-      "vix": "17.4 \u2014 normal.",
-      "pct_above_200dma": "50% of the S&P 500 above its 200-DMA \u2014 narrowing \u2014 fewer names holding up the index.",
+      "vix": "17.0 \u2014 normal.",
+      "pct_above_200dma": "51% of the S&P 500 above its 200-DMA \u2014 narrowing \u2014 fewer names holding up the index.",
       "ad_line_proxy": "Breadth confirms the index \u2014 no divergence."
     },
     "watch": [
       "Credit spreads are the key tell right now \u2014 widening here would confirm rising risk.",
       "With valuations this stretched, favor quality and proven earnings over speculative names.",
-      "Thin breadth argues for tighter stops and smaller new positions.",
       "Inflation is re-accelerating \u2014 watch the next CPI/PCE print and Fed tone."
     ],
     "summary": "2 of 4 regime conditions active \u2014 Watch. Valuations are stretched \u2014 the Buffett indicator at a record, a thin equity-risk premium. Still, the cycle holds \u2014 leading indicators still rising, the yield curve still positive, credit spreads calm. Breadth is healthy, so no regime break yet."
   },
   "history": [
-    {
-      "date": "2026-09-19",
-      "composite": 50.3,
-      "structural": 93.3,
-      "cycle": 37.9,
-      "cape": 40.94,
-      "buffett_z": 3.61,
-      "yield_curve": 0.87,
-      "hy_oas": 2.7,
-      "vix": 14.81,
-      "pct_above_200": 49.3,
-      "goldman": 53.2,
-      "hindenburg_raw": false,
-      "titanic_raw": true,
-      "new_high_pct": 0.4,
-      "new_low_pct": 5.99,
-      "fear_greed": 29.1,
-      "umich": 55.2,
-      "sloos": 0.0,
-      "margin_debt_yoy": 46.58,
-      "hy_momentum_bps": 4.0,
-      "hy_mom_score": 51.3,
-      "regime_count": 1,
-      "credit_score": 58.2,
-      "cycle_score": 37.9,
-      "valuation_score": 93.3,
-      "breadth_score": 54.1,
-      "labor_score": 12.2,
-      "lei_streak": 0,
-      "nyfed_prob": 13.3
-    },
     {
       "date": "2026-09-20",
       "composite": 50.6,
@@ -3736,6 +3704,37 @@
       "cycle_score": 36.7,
       "valuation_score": 81.2,
       "breadth_score": 40.4,
+      "labor_score": 12.2,
+      "lei_streak": 0,
+      "nyfed_prob": 18.3
+    },
+    {
+      "date": "2026-12-21",
+      "composite": 51.5,
+      "structural": 81.1,
+      "cycle": 36.7,
+      "cape": 30.81,
+      "buffett_z": 3.43,
+      "yield_curve": 0.56,
+      "hy_oas": 3.65,
+      "vix": 17.0,
+      "pct_above_200": 51.0,
+      "goldman": 49.3,
+      "hindenburg_raw": false,
+      "titanic_raw": false,
+      "new_high_pct": 1.8,
+      "new_low_pct": 1.0,
+      "fear_greed": 40.1,
+      "umich": 51.5,
+      "sloos": 1.7,
+      "margin_debt_yoy": 29.76,
+      "hy_momentum_bps": 99.0,
+      "hy_mom_score": 83.0,
+      "regime_count": 2,
+      "credit_score": 70.7,
+      "cycle_score": 36.7,
+      "valuation_score": 81.1,
+      "breadth_score": 39.7,
       "labor_score": 12.2,
       "lei_streak": 0,
       "nyfed_prob": 18.3
