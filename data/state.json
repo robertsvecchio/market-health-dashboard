@@ -1,23 +1,23 @@
 {
-  "last_run_utc": "2026-12-23T19:47:23.875299+00:00",
+  "last_run_utc": "2026-12-24T19:46:39.512486+00:00",
   "mcclellan": {
-    "ema19": 171.50518769134786,
-    "ema39": 88.25384373838848
+    "ema19": 231.10817593624114,
+    "ema39": 122.2179050584831
   },
   "alerts": {
     "last_snapshot": {
       "goldman": 49.3,
       "nyfed_prob": 18.1,
       "yield_curve": 0.57,
-      "vix": 15.86,
-      "pct_above_200": 54.0,
-      "regime_count": 2,
-      "credit_score": 69.0,
+      "vix": 14.82,
+      "pct_above_200": 57.4,
+      "regime_count": 1,
+      "credit_score": 67.9,
       "labor_score": 12.2,
-      "hy_oas": 3.58,
+      "hy_oas": 3.55,
       "sahm_rule": -0.03
     },
-    "last_sent_utc": "2026-12-23T19:47:53.247667+00:00",
+    "last_sent_utc": "2026-12-24T19:47:01.772404+00:00",
     "last_send_ok": true
   },
   "history": [
@@ -6167,6 +6167,37 @@
       "cycle_score": 36.7,
       "valuation_score": 81.2,
       "breadth_score": 36.5,
+      "labor_score": 12.2,
+      "lei_streak": 0,
+      "nyfed_prob": 18.1
+    },
+    {
+      "date": "2026-12-24",
+      "composite": 49.4,
+      "structural": 81.2,
+      "cycle": 36.7,
+      "cape": 30.81,
+      "buffett_z": 3.42,
+      "yield_curve": 0.57,
+      "hy_oas": 3.55,
+      "vix": 14.82,
+      "pct_above_200": 57.4,
+      "goldman": 49.3,
+      "hindenburg_raw": false,
+      "titanic_raw": false,
+      "new_high_pct": 3.8,
+      "new_low_pct": 0.0,
+      "fear_greed": 54.3,
+      "umich": 51.5,
+      "sloos": 1.7,
+      "margin_debt_yoy": 29.76,
+      "hy_momentum_bps": 75.0,
+      "hy_mom_score": 75.0,
+      "regime_count": 1,
+      "credit_score": 67.9,
+      "cycle_score": 36.7,
+      "valuation_score": 81.2,
+      "breadth_score": 31.0,
       "labor_score": 12.2,
       "lei_streak": 0,
       "nyfed_prob": 18.1
