@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_utc": "2026-12-24T19:46:39.512486+00:00",
-    "generated_display": "Dec 24 2026, 11:46 AM PT",
+    "generated_utc": "2026-12-25T19:33:59.439139+00:00",
+    "generated_display": "Dec 25 2026, 11:33 AM PT",
     "schema_version": 3,
     "notes": "Each metric carries status/source. status 'proxy' = computed stand-in for a proprietary/unavailable series (see notes)."
   },
@@ -43,15 +43,15 @@
       "decline_note": "LEI declining 0 consecutive month(s) \u2014 threshold is 3"
     },
     "yield_curve_10y3m": {
-      "value": 0.57,
+      "value": 0.58,
       "status": "ok",
       "source": "FRED:T10Y3M",
-      "asof": "2026-12-23",
+      "asof": "2026-12-24",
       "notes": "10yr minus 3mo Treasury spread",
       "trend": {
         "direction": "rising",
-        "change": 0.02,
-        "pct": 3.64,
+        "change": 0.03,
+        "pct": 5.45,
         "periods": 21
       },
       "spark": [
@@ -74,7 +74,7 @@
         1.09,
         0.78,
         0.61,
-        0.57
+        0.58
       ],
       "any_negative_in_spark": true,
       "post_inversion": true,
@@ -430,7 +430,7 @@
       "above_threshold": false
     },
     "recession_prob": {
-      "value": 18.1,
+      "value": 17.9,
       "status": "ok",
       "source": "derived: Estrella-Mishkin (NY Fed model) from T10Y3M",
       "notes": "12-month-ahead recession probability. NY Fed Estrella-Mishkin probit model: P = \u03a6(-0.5333 - 0.6629 \u00d7 10y3m spread). Crossed 30% before every US recession since 1969 (one near-miss, 1998).",
@@ -454,11 +454,11 @@
         10.5,
         14.7,
         17.4,
-        18.1
+        17.9
       ],
       "threshold": 30.0,
       "above_threshold": false,
-      "spread_input": 0.57,
+      "spread_input": 0.58,
       "derived": true
     },
     "hy_momentum": {
@@ -566,12 +566,12 @@
       "below_40": false
     },
     "mcclellan": {
-      "value": 108.89,
+      "value": 130.24,
       "status": "proxy",
       "source": "Alpaca S&P500 internals",
       "notes": "Ratio-adjusted McClellan Oscillator (S&P500 proxy). Seeds/accumulates via state file across daily runs; trust after ~40 sessions.",
-      "ema19": 231.108,
-      "ema39": 122.218,
+      "ema19": 284.704,
+      "ema39": 154.46,
       "negative": false
     },
     "hindenburg_omen_today": {
@@ -653,7 +653,7 @@
       "source": "CNN (production.dataviz.cnn.io)",
       "notes": "CNN's official Fear & Greed Index. 0=Extreme Fear, 100=Extreme Greed.",
       "label": "Neutral",
-      "timestamp": "2026-12-24T19:29:37+00:00",
+      "timestamp": "2026-12-24T23:59:55+00:00",
       "spark": [
         19.4,
         23.5,
@@ -806,7 +806,7 @@
       "source": "derived: LEI + yield curve",
       "notes": "business-cycle phase heuristic",
       "lei_direction": "rising",
-      "yield_curve": 0.57,
+      "yield_curve": 0.58,
       "favored_sectors": [
         "XLK",
         "XLI",
@@ -835,7 +835,7 @@
       "above_50": false
     },
     "composite": {
-      "value": 49.4,
+      "value": 49.0,
       "status": "ok",
       "source": "derived",
       "notes": "5-bucket weighted composite: credit(30%) cycle(25%) valuation(20%,capped70) breadth(15%) labor(10%)",
@@ -870,7 +870,7 @@
       "derived": true
     },
     "breadth_score": {
-      "value": 31.0,
+      "value": 28.2,
       "status": "ok",
       "source": "derived",
       "notes": "Breadth bucket: % above 200DMA(60%) McClellan percentile(40%)",
@@ -948,37 +948,6 @@
     "summary": "1 of 4 regime conditions active \u2014 No Signal. Valuations are stretched \u2014 the Buffett indicator at a record, a thin equity-risk premium. Still, the cycle holds \u2014 leading indicators still rising, the yield curve still positive, credit spreads calm. Breadth is healthy, so no regime break yet."
   },
   "history": [
-    {
-      "date": "2026-09-23",
-      "composite": 49.6,
-      "structural": 94.0,
-      "cycle": 37.6,
-      "cape": 41.59,
-      "buffett_z": 3.61,
-      "yield_curve": 0.8,
-      "hy_oas": 2.68,
-      "vix": 15.03,
-      "pct_above_200": 48.7,
-      "goldman": 53.5,
-      "hindenburg_raw": false,
-      "titanic_raw": true,
-      "new_high_pct": 1.8,
-      "new_low_pct": 5.79,
-      "fear_greed": 36.3,
-      "umich": 55.2,
-      "sloos": 0.0,
-      "margin_debt_yoy": 46.58,
-      "hy_momentum_bps": -8.0,
-      "hy_mom_score": 47.3,
-      "regime_count": 1,
-      "credit_score": 56.9,
-      "cycle_score": 37.6,
-      "valuation_score": 94.0,
-      "breadth_score": 53.0,
-      "labor_score": 12.2,
-      "lei_streak": 0,
-      "nyfed_prob": 14.4
-    },
     {
       "date": "2026-09-24",
       "composite": 50.2,
@@ -3737,6 +3706,37 @@
       "labor_score": 12.2,
       "lei_streak": 0,
       "nyfed_prob": 18.1
+    },
+    {
+      "date": "2026-12-25",
+      "composite": 49.0,
+      "structural": 81.2,
+      "cycle": 36.7,
+      "cape": 30.81,
+      "buffett_z": 3.42,
+      "yield_curve": 0.58,
+      "hy_oas": 3.55,
+      "vix": 14.82,
+      "pct_above_200": 57.4,
+      "goldman": 49.3,
+      "hindenburg_raw": false,
+      "titanic_raw": false,
+      "new_high_pct": 3.8,
+      "new_low_pct": 0.0,
+      "fear_greed": 54.3,
+      "umich": 51.5,
+      "sloos": 1.7,
+      "margin_debt_yoy": 29.76,
+      "hy_momentum_bps": 75.0,
+      "hy_mom_score": 75.0,
+      "regime_count": 1,
+      "credit_score": 67.9,
+      "cycle_score": 36.7,
+      "valuation_score": 81.2,
+      "breadth_score": 28.2,
+      "labor_score": 12.2,
+      "lei_streak": 0,
+      "nyfed_prob": 17.9
     }
   ]
 }
